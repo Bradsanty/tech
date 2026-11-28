@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f4efe5">
+  <title>TechDiagnostic — Diagnóstico técnico</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="#" aria-label="TechDiagnostic inicio">
+        <span class="brand-mark"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10.5 2h3l.7 2.3a8 8 0 0 1 1.6.7l2.2-1 1.5 2.6-1.7 1.7c.1.5.2.9.2 1.4l2.1 1.1-.8 2.9-2.4-.2a8 8 0 0 1-1.1 1.3l.7 2.3-2.7 1.3-1.4-2a8 8 0 0 1-1.5-.1l-1.5 1.9-2.5-1.6.8-2.3a8 8 0 0 1-.8-1.3l-2.4.1-.6-3 2.2-1a8 8 0 0 1 .3-1.4L4.1 6.2l1.7-2.5 2.1 1.1a8 8 0 0 1 1.5-.6L10.5 2Z"/><circle cx="12" cy="11.5" r="3.1"/></svg></span>
+        <span>TechDiagnostic</span>
+      </a>
+
+      <nav class="nav-list" aria-label="Navegación principal">
+        <button class="nav-item active" data-view="panel"><span class="nav-icon">⌂</span><span>Panel principal</span></button>
+        <button class="nav-item" data-view="diagnosis"><span class="nav-icon">⚕</span><span>Nuevo diagnóstico</span></button>
+        <button class="nav-item" data-view="clients"><span class="nav-icon">♙</span><span>Clientes</span></button>
+        <button class="nav-item" data-view="reports"><span class="nav-icon">▤</span><span>Reportes</span></button>
+      </nav>
+
+      <div class="sidebar-footer">
+        <button class="nav-item" id="configButton"><span class="nav-icon">⚙</span><span>Configuración</span></button>
+      </div>
+    </aside>
+
+    <main class="main-content">
+      <header class="topbar">
+        <button class="menu-button" id="menuButton" aria-label="Abrir menú">☰</button>
+        <div>
+          <p class="eyebrow" id="pageEyebrow">Centro de soporte</p>
+          <h1 id="pageTitle">Panel principal</h1>
+        </div>
+        <div class="profile">
+          <span class="status-dot"></span>
+          <div class="avatar">EP</div>
+        </div>
+      </header>
+
+      <section class="view active" id="panelView">
+        <div class="hero-card">
+          <div class="hero-copy">
+            <span class="hero-tag">Asistente técnico inteligente</span>
+            <h2>Diagnostica fallas<br>de forma rápida</h2>
+            <p>Responde unas preguntas y recibe un prediagnóstico orientado a su siguiente paso técnico.</p>
+            <button class="primary-button" id="startDiagnosis">Comenzar diagnóstico <span>→</span></button>
+          </div>
+          <div class="hero-visual" aria-hidden="true">
+            <div class="orb orb-one"></div>
+            <div class="orb orb-two"></div>
+            <div class="device-card">
+              <div class="device-screen">
+                <div class="pulse-ring"><span>✓</span></div>
+                <div class="mini-lines"><i></i><i></i><i></i></div>
+              </div>
+              <div class="device-base"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section-heading">
+          <div><p class="eyebrow">Acceso rápido</p><h3>¿Qué necesitas revisar?</h3></div>
+        </div>
+
+        <div class="device-grid">
+          <button class="device-option" data-device="PC de escritorio">
+            <span class="device-icon">▰</span><span><strong>PC de escritorio</strong><small>Torres y equipos fijos</small></span><b>›</b>
+          </button>
+          <button class="device-option" data-device="Laptop">
+            <span class="device-icon">▯</span><span><strong>Laptop</strong><small>Portátiles y notebooks</small></span><b>›</b>
+          </button>
+          <button class="device-option" data-device="Smartphone">
+            <span class="device-icon">▯</span><span><strong>Smartphone</strong><small>Dispositivos móviles</small></span><b>›</b>
+          </button>
+        </div>
+
+        <div class="dashboard-row">
+          <article class="recent-card">
+            <div class="card-heading"><h3>Historial reciente</h3><button class="text-button" data-view-link="reports">Ver todo</button></div>
+            <div id="recentList" class="recent-list"></div>
+          </article>
+          <article class="tip-card">
+            <span class="tip-label">Consejo de seguridad</span>
+            <h3>Antes de abrir el equipo</h3>
+            <p>Desconéctalo de la energía y evita tocar componentes sin descargar la electricidad estática.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="view" id="diagnosisView">
+        <div class="diagnosis-layout">
+          <div class="diagnosis-card">
+            <div class="progress-meta"><span id="stepLabel">Paso 1 de 4</span><span id="progressPercent">25%</span></div>
+            <div class="progress-track"><div class="progress-bar" id="progressBar"></div></div>
+
+            <form id="diagnosisForm">
+              <div class="step active" data-step="1">
+                <p class="eyebrow">Información inicial</p>
+                <h2>¿Qué equipo presenta la falla?</h2>
+                <p class="step-description">Selecciona el tipo de dispositivo para ajustar las preguntas.</p>
+                <div class="choice-grid" id="deviceChoices">
+                  <label class="choice-card"><input type="radio" name="device" value="PC de escritorio"><span class="choice-icon">▰</span><strong>PC de escritorio</strong></label>
+                  <label class="choice-card"><input type="radio" name="device" value="Laptop"><span class="choice-icon">▯</span><strong>Laptop</strong></label>
+                  <label class="choice-card"><input type="radio" name="device" value="Smartphone"><span class="choice-icon">▯</span><strong>Smartphone</strong></label>
+                </div>
+                <div class="field"><label for="clientName">Nombre del cliente <span>opcional</span></label><input id="clientName" type="text" placeholder="Ej. María Gómez"></div>
+              </div>
+
+              <div class="step" data-step="2">
+                <p class="eyebrow">Síntomas principales</p>
+                <h2>¿Qué ocurre con el equipo?</h2>
+                <p class="step-description">Puedes seleccionar más de una opción.</p>
+                <div class="symptom-grid">
+                  <label class="symptom"><input type="checkbox" name="symptom" value="no-enciende"><span>◯</span><strong>No enciende</strong></label>
+                  <label class="symptom"><input type="checkbox" name="symptom" value="pantalla-negra"><span>▣</span><strong>Sin imagen</strong></label>
+                  <label class="symptom"><input type="checkbox" name="symptom" value="reinicios"><span>↻</span><strong>Se reinicia</strong></label>
+                  <label class="symptom"><input type="checkbox" name="symptom" value="lentitud"><span>⌛</span><strong>Funciona lento</strong></label>
+                  <label class="symptom"><input type="checkbox" name="symptom" value="ruidos"><span>≋</span><strong>Ruidos extraños</strong></label>
+                  <label class="symptom"><input type="checkbox" name="symptom" value="calentamiento"><span>♨</span><strong>Se calienta</strong></label>
+                  <label class="symptom"><input type="checkbox" name="symptom" value="pitidos"><span>〽</span><strong>Hace pitidos</strong></label>
+                  <label class="symptom"><input type="checkbox" name="symptom" value="perifericos"><span>⌨</span><strong>Falla periférico</strong></label>
+                </div>
+              </div>
+
+              <div class="step" data-step="3">
+                <p class="eyebrow">Comportamiento</p>
+                <h2>Cuéntanos qué has observado</h2>
+                <p class="step-description">Esta información mejora la orientación del diagnóstico.</p>
+                <div class="field"><label for="failureDescription">Descripción de la falla</label><textarea id="failureDescription" rows="5" placeholder="Describe cuándo comenzó, qué mensajes aparecen y qué intentaste..."></textarea></div>
+                <div class="field"><label>¿Desde cuándo ocurre?</label><div class="inline-options"><label><input type="radio" name="duration" value="Hace unas horas"><span>Hace horas</span></label><label><input type="radio" name="duration" value="Hace unos días"><span>Hace días</span></label><label><input type="radio" name="duration" value="Hace varias semanas"><span>Hace semanas</span></label></div></div>
+              </div>
+
+              <div class="step" data-step="4">
+                <p class="eyebrow">Acciones previas</p>
+                <h2>¿Qué intentaste antes de llegar aquí?</h2>
+                <p class="step-description">Selecciona las acciones realizadas.</p>
+                <div class="action-grid">
+                  <label class="action"><input type="checkbox" name="action" value="reinicio"><span>↻</span><strong>Reiniciar</strong></label>
+                  <label class="action"><input type="checkbox" name="action" value="cable"><span>⌁</span><strong>Revisar cables</strong></label>
+                  <label class="action"><input type="checkbox" name="action" value="modo-seguro"><span>◆</span><strong>Modo seguro</strong></label>
+                  <label class="action"><input type="checkbox" name="action" value="ninguna"><span>—</span><strong>No hice nada</strong></label>
+                </div>
+                <div class="disclaimer"><strong>Importante</strong><p>Este asistente ofrece un prediagnóstico orientativo. No sustituye la revisión de un técnico especializado.</p></div>
+              </div>
+
+              <div class="step" data-step="5">
+                <div class="result-header">
+                  <span class="result-status">Diagnóstico generado</span>
+                  <h2 id="resultTitle">Posible falla identificada</h2>
+                </div>
+                <div class="result-content">
+                  <div class="result-score"><span id="scoreValue">85%</span><small>coincidencia</small></div>
+                  <div class="result-details">
+                    <p class="eyebrow">Resultado principal</p>
+                    <h3 id="resultProblem">Revisión técnica recomendada</h3>
+                    <p id="resultDescription"></p>
+                  </div>
+                </div>
+                <div class="recommendation-box"><p class="eyebrow">Plan recomendado</p><ul id="resultActions"></ul></div>
+              </div>
+
+              <div class="form-actions">
+                <button type="button" class="secondary-button" id="backButton" disabled>← Atrás</button>
+                <button type="button" class="primary-button" id="nextButton">Continuar <span>→</span></button>
+              </div>
+            </form>
+          </div>
+
+          <aside class="diagnosis-summary">
+            <p class="eyebrow">Resumen del caso</p>
+            <h3 id="summaryDevice">Equipo por seleccionar</h3>
+            <div class="summary-block"><span>Cliente</span><strong id="summaryClient">Sin nombre</strong></div>
+            <div class="summary-block"><span>Síntomas</span><strong id="summarySymptoms">Sin registrar</strong></div>
+            <div class="summary-block"><span>Duración</span><strong id="summaryDuration">Sin registrar</strong></div>
+          </aside>
+        </div>
+      </section>
+
+      <section class="view" id="clientsView">
+        <div class="simple-card"><div class="card-heading"><div><p class="eyebrow">Base local</p><h3>Clientes registrados</h3></div></div><div id="clientsList" class="table-list"></div></div>
+      </section>
+
+      <section class="view" id="reportsView">
+        <div class="simple-card"><div class="card-heading"><div><p class="eyebrow">Historial</p><h3>Reportes de diagnóstico</h3></div><button class="secondary-button small" id="clearHistory">Limpiar historial</button></div><div id="reportsList" class="table-list"></div></div>
+      </section>
+    </main>
+  </div>
+
+  <div class="toast" id="toast" role="status"></div>
+  <script src="app.js"></script>
+</body>
+</html>

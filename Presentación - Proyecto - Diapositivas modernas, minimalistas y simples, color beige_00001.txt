@@ -1,0 +1,114 @@
+TECHDIAGNOSGTIC
+
+Equipo Pulp
+Julian Alejandro De La Hoz
+Galeano
+Bradley Santiago De La Hoz
+Parody
+Juan Camilo Ducuara
+
+Ceballos
+
+NUESTRO EQUIPO
+
+julian bradley juan
+a
+INDRODUCCION ¿EF TechDiagnostic
+
+Asistente de Diagnóstico Técnico
+
+fw Panel Principal
+
+Ax Clientes
+
+e e
+| e C h D | da OQ n O st | C e S E] Reportes Iniciar Nuevo Diagnóstico Historial Reciente
+8) Configuración
+e
+U N a a p p a S | ste N t e Comenzar Análisis Y o ape Fane ks
+Cliente: Carlos Ruiz
+e;°e Laptop - Pantalls azul
+U e da | | | Za e | Diagndéstice: Memoria RAM (Campletada)
+Computador de Escritorio Laptop Smartphone
+
+soporte técnico
+
+Cliente: Maria Gómez
+PC-No enciende
+
+OBJETIVOS DEL
+
+PROYECTO
+
+{} TechDiagnostic
+
+Nuevo Diagnóstico en Proceso: Cliente - María Gómez
+
+i Panel Principal
+& Clientes
+
+El Reportes Descripción Detallada de la Falla
+
+a
+
+© Configuración (E equipo no enciende. Al presionar el botón de encendido, los ventiladores no
+¡giran y no hay luz de LED ni sonido de BIOS. yl
+
+Selección Rápida de Síntomas
+Dx] No enciende (X] Sin LED de energía (X] Ventiladores no giran (] Pantalla negra
+(1 Pitidos de error
+
+OBJETIVOS GENERALES
+
+-Agilizar el diagnostico
+de fallas
+
+Brindar apoyo tecnico a
+las personas con poco
+conocimiento
+
+PUNTOSIMPORTANTES
+
+DIAGNOSTICO DIAGNOSTICO CON
+
+No es un diagnostico BASE DE DATOS
+
+definitivo. Uso de base de datos.
+
+LOGICA DE DESCARTE
+
+Funcina mediante filtros.
+
+>
+
+CONCLUSIÓN
+
+TechDiagnostic agiliza el
+soporte técnico inicial,
+entregando
+prediagnósticos y
+respuestas confiables en
+segundos mediante una
+lógica simple y accesible.
+
+{3 TechDiagnostic
+
+Diagnóstico Exitoso Completado
+
+Li Panel Principal
+
+5 Clientes Falla Común Resuelta: Cliente - Maria Gómez
+
+Reportes Problema Identificado: Falla en Módulo de Memoria RAM (3 Pitidos Largos) Y
+© Configuración Plan de Acción y Cotización:
+
+Acción Realizada: Limpieza de contactos y sustitución de módulo RAM dañado.
+
+Repuesto (RAM 8GB DOR4): $50 USD | Mano de Obra (Servicio Técnico): $40 USD | Total Estimado:
+$90 USO
+
+Generar Informe Final y Garantía
+
+¡GRACIAS POR
+SU ATENCION!
+
